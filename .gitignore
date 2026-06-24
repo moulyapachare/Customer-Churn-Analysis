@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained artifacts (regenerate with `python -m src.train`)
+models/*.joblib
+reports/metrics.json
+reports/figures/*.png
+
+# Raw data is large / licensed-as-is; keep it out of git (see data/README.md)
+data/raw/*.csv
+data/processed/*.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Keep the empty folders
+!**/.gitkeep
