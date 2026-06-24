@@ -3,14 +3,6 @@
 This project uses the **Telco Customer Churn** dataset (7043 rows, 21 columns),
 the same data IBM ships with their Cloud Pak for Data churn tutorial.
 
-## Get the data
-
-Download `Telco-Customer-Churn.csv` from either source and drop it into
-`data/raw/`:
-
-- Kaggle: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
-- IBM sample data: https://github.com/IBM/telco-customer-churn-on-icp4d/tree/master/data
-
 Final path must be:
 
 ```
